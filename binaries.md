@@ -41,25 +41,20 @@ Emscripten and xterm.js to emulate a terminal in your browser. WASI
 binaries are supported too. The Wasm execution happens using WebWorkers
 if the browser supports them. Originally developed for the cryptology
 playground "CrypTool-Online". Code is open-source on GitHub.</p></td>
-<td><p>OpenSSL-React app: <a
-href="https://github.com/cryptool-org/openssl-webterm">https://github.com/cryptool-org/openssl-webterm</a><br />
-Basic Wasm terminal: <a
-href="https://github.com/cryptool-org/wasm-webterm">https://github.com/cryptool-org/wasm-webterm</a><br />
-Running sample: <a
-href="https://www.cryptool.org/en/cto/openssl">https://www.cryptool.org/en/cto/openssl</a></p></td>
+<td><p>[OpenSSL-React app](https://github.com/cryptool-org/openssl-webterm)<br />
+[Basic Wasm terminal](https://github.com/cryptool-org/wasm-webterm)<br />
+[Running sample](https://www.cryptool.org/en/cto/openssl)</p></td>
 </tr>
 <tr class="odd">
 <td><p>OpenSSL for Windows</p></td>
 <td><p>Works with MSVC++, Builder 3/4/5, and MinGW. Comes in form of
 self-install executables.</p></td>
-<td><p><a
-href="https://slproweb.com/products/Win32OpenSSL.html">https://slproweb.com/products/Win32OpenSSL.html</a></p></td>
+<td><p>https://slproweb.com/products/Win32OpenSSL.html</p></td>
 </tr>
 <tr class="odd">
 <td><p>OpenSSL for Solaris</p></td>
 <td><p>Versions for Solaris 2.5 - 11 SPARC and X86</p></td>
-<td><p><a
-href="http://www.unixpackages.com/">http://www.unixpackages.com/</a></p></td>
+<td><p>http://www.unixpackages.com/</p></td>
 </tr>
 <tr class="odd">
 <td><p>OpensSSL for Windows, Linux, OSX, Android</p></td>
@@ -68,9 +63,8 @@ href="http://www.unixpackages.com/">http://www.unixpackages.com/</a></p></td>
 <em>Linux</em> x86/x86_64 (gcc 4.6, 4.8, 4.9, 5, 6, 7)<br />
 <em>OSx</em> (Apple clang).<br />
 Cross-building ready recipe: Linux ARM, Android.</p></td>
-<td><p><a href="https://www.conan.io">https://www.conan.io</a><br />
-<a
-href="https://conan.io/center/recipes/openssl?version=">https://conan.io/center/recipes/openssl?version=</a></p></td>
+<td><p><https://www.conan.io<br />
+https://conan.io/center/recipes/openssl?version=</p></td>
 </tr>
 <tr class="odd">
 <td><p>OpenSSL for Windows</p></td>
@@ -81,8 +75,7 @@ development tools, but may be used for any Windows applications. The
 OpenSSL DLLs and EXE files are digitally code signed 'Open Source
 Developer, François PIETTE', so applications can self verify them for
 corruption.</p></td>
-<td><p><a
-href="http://wiki.overbyte.eu/wiki/index.php/ICS_Download">http://wiki.overbyte.eu/wiki/index.php/ICS_Download</a></p></td>
+<td><p>http://wiki.overbyte.eu/wiki/index.php/ICS_Download</p></td>
 </tr>
 <tr class="odd">
 <td><p>OpenSSL for Windows</p></td>
@@ -91,8 +84,7 @@ no external dependencies. The binary distributions can be used
 standalone or integrated into any Windows application. Installer, EXEs
 and DLLs are digitally signed with 'FireDaemon Technologies Limited'
 Extended Validation (EV) code signing certificate.</p></td>
-<td><p><a
-href="https://www.firedaemon.com/get-openssl"><span>https://www.firedaemon.com/get-openssl</span></a></p></td>
+<td><p>https://www.firedaemon.com/get-openssl</p></td>
 </tr>
 <tr class="odd">
 <td><p>OpenSSL for NonStop</p></td>
@@ -101,8 +93,7 @@ HPE NonStop Operating Systems. Threaded versions are included. The SPT
 version depends on FLOSS, otherwise there are no other dependencies.
 32-bit versions are available. The builds are done by the ITUGLIB
 Technical Committee as part of Connect.</p></td>
-<td><p><a
-href="https://ituglib.connect-community.org/apps/Ituglib/SrchOpenSrcLib.xhtml"><span>https://ituglib.connect-community.org/apps/Ituglib/SrchOpenSrcLib.xhtml</span></a></p></td>
+<td><p>https://ituglib.connect-community.org/apps/Ituglib/SrchOpenSrcLib.xhtml</p></td>
 </tr>
 </tbody>
 </table>
