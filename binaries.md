@@ -48,11 +48,6 @@ href="https://github.com/cryptool-org/wasm-webterm">https://github.com/cryptool-
 Running sample: <a
 href="https://www.cryptool.org/en/cto/openssl">https://www.cryptool.org/en/cto/openssl</a></p></td>
 </tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
 <tr class="odd">
 <td><p>OpenSSL for Windows</p></td>
 <td><p>Works with MSVC++, Builder 3/4/5, and MinGW. Comes in form of
@@ -60,21 +55,11 @@ self-install executables.</p></td>
 <td><p><a
 href="https://slproweb.com/products/Win32OpenSSL.html">https://slproweb.com/products/Win32OpenSSL.html</a></p></td>
 </tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
 <tr class="odd">
 <td><p>OpenSSL for Solaris</p></td>
 <td><p>Versions for Solaris 2.5 - 11 SPARC and X86</p></td>
 <td><p><a
 href="http://www.unixpackages.com/">http://www.unixpackages.com/</a></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr class="odd">
 <td><p>OpensSSL for Windows, Linux, OSX, Android</p></td>
@@ -86,11 +71,6 @@ Cross-building ready recipe: Linux ARM, Android.</p></td>
 <td><p><a href="https://www.conan.io">https://www.conan.io</a><br />
 <a
 href="https://conan.io/center/recipes/openssl?version=">https://conan.io/center/recipes/openssl?version=</a></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
 </tr>
 <tr class="odd">
 <td><p>OpenSSL for Windows</p></td>
@@ -104,11 +84,6 @@ corruption.</p></td>
 <td><p><a
 href="http://wiki.overbyte.eu/wiki/index.php/ICS_Download">http://wiki.overbyte.eu/wiki/index.php/ICS_Download</a></p></td>
 </tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
 <tr class="odd">
 <td><p>OpenSSL for Windows</p></td>
 <td><p>OpenSSL 3.3 and 3.0 LTS pre-compiled for Microsoft Windows with
@@ -119,11 +94,6 @@ Extended Validation (EV) code signing certificate.</p></td>
 <td><p><a
 href="https://www.firedaemon.com/get-openssl"><span>https://www.firedaemon.com/get-openssl</span></a></p></td>
 </tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
 <tr class="odd">
 <td><p>OpenSSL for NonStop</p></td>
 <td><p>Pre-compiled NonStop ia64/x86 executables and libraries for the
@@ -133,16 +103,6 @@ version depends on FLOSS, otherwise there are no other dependencies.
 Technical Committee as part of Connect.</p></td>
 <td><p><a
 href="https://ituglib.connect-community.org/apps/Ituglib/SrchOpenSrcLib.xhtml"><span>https://ituglib.connect-community.org/apps/Ituglib/SrchOpenSrcLib.xhtml</span></a></p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
 </tr>
 </tbody>
 </table>
@@ -163,20 +123,12 @@ to, seen by, or in any way benefit the OpenSSL project.*
 
 | Product                                        | Description                                                                                                                                                                                                                                                                                                                                                                                                                            | URL                                                     |
 |------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
-|                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                        |                                                         |
 | Intel® QuickAssist Technology engine           | Intel® QuickAssist Technology (http://www.intel.com/content/www/us/en/embedded/technology/quickassist/overview.html) provides acceleration for a number of cryptographic algorithms. QAT_engine adds support for Intel® QuickAssist Technology to OpenSSL-1.1.0 via the ENGINE framework. The definitive list of algorithms exposed into OpenSSL (a subset of those supported in the device) is defined on the associated github page. | <https://github.com/01org/QAT_Engine>                   |
 | ATECCX08 engine                                | Support for the Atmel ATECC508A (http://www.atmel.com/devices/ATECC508A.aspx) hardware to provide secure key storage, ECC cryptographic calculations for the ECC NIST P-256 curve, and FIPS certified hardware Random Number Generator.                                                                                                                                                                                                | <https://github.com/AtmelCSO/cryptoauth-openssl-engine> |
-|                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                        |                                                         |
 | GOST engine                                    | A reference implementation of the Russian GOST crypto algorithms for OpenSSL. The presence of this engine also enables the built-in OpenSSL support for GOST TLS ciphersuites. (Note: this engine is for OpenSSL version 1.1.0 and above. Previous versions of OpenSSL used a built-in GOST engine)                                                                                                                                    | <https://github.com/gost-engine/engine>                 |
-|                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                        |                                                         |
 | ISARA Radiate Solution Suite OpenSSL Connector | Commercially available engine and source code patch for OpenSSL 1.0.2 branch. The ISARA Radiate OpenSSL Connector lets you implement OpenSSL using quantum safe algorithms. ISARA Radiate (https://www.isara.com/isara-radiate/) gives you the cryptographic building blocks to create applications that will resist attacks by quantum computers.                                                                                     | <https://www.isara.com/openssl/1/>                      |
-|                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                        |                                                         |
 | BEE2EVP engine                                 | Implements the Belarusian national cryptography: symmetric and public-key encryption, MAC, AEAD, hashing, digital signature. Encapsulates the Bee2 core cryptographic library into OpenSSL using the EVP interface.                                                                                                                                                                                                                    | <https://github.com/bcrypto/bee2evp>                    |
-|                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                        |                                                         |
 | wolfSSL wolfEngine                             | wolfSSL has an OpenSSL engine, wolfEngine. wolfEngine is structured as a separate standalone library which links against wolfSSL (libwolfssl) and OpenSSL. wolfEngine implements and exposes an OpenSSL engine implementation which wraps the wolfCrypt native API internally. Algorithm support matches that as listed on the wolfCrypt FIPS 140-2 certificate \#3389.                                                                | <https://github.com/wolfSSL/wolfEngine>                 |
-|                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                        |                                                         |
 | wolfSSL wolfProvider                           | Similar to the wolfEngine above, the wolfSSL team has also created the wolfProvider. The wolfProvider is structured as a separate standalone library which links against wolfSSL (libwolfssl) and OpenSSL 3.0.0 using the new provider API. Algorithm support matches that as listed on the wolfCrypt FIPS 140-2 certificate \#3389.                                                                                                   | <https://github.com/wolfSSL/wolfProvider>               |
-|                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                        |                                                         |
-|                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                        |                                                         |
 
 Third Party OpenSSL compatible engines
