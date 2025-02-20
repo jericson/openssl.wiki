@@ -24,79 +24,19 @@ sponsor](https://www.openssl.org/support/donations.html).**
 Use these OpenSSL derived products at your own risk; these products have
 not been evaluated or tested by the OpenSSL project.
 
-<table>
-<caption>Third Party OpenSSL Related Binary Distributions</caption>
-<thead>
-<tr class="header">
-<th scope="col"><p>Product</p></th>
-<th scope="col"><p>Description</p></th>
-<th scope="col"><p>URL</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><p>OpenSSL for Web (using WebAssembly)</p></td>
-<td><p>OpenSSL 3.0 ported to WebAssembly (in October 2021). Uses
-Emscripten and xterm.js to emulate a terminal in your browser. WASI
-binaries are supported too. The Wasm execution happens using WebWorkers
-if the browser supports them. Originally developed for the cryptology
-playground "CrypTool-Online". Code is open-source on GitHub.</p></td>
-<td><p>[OpenSSL-React app](https://github.com/cryptool-org/openssl-webterm)<br />
-[Basic Wasm terminal](https://github.com/cryptool-org/wasm-webterm)<br />
-[Running sample](https://www.cryptool.org/en/cto/openssl)</p></td>
-</tr>
-<tr class="odd">
-<td><p>OpenSSL for Windows</p></td>
-<td><p>Works with MSVC++, Builder 3/4/5, and MinGW. Comes in form of
-self-install executables.</p></td>
-<td><p>https://slproweb.com/products/Win32OpenSSL.html</p></td>
-</tr>
-<tr class="odd">
-<td><p>OpenSSL for Solaris</p></td>
-<td><p>Versions for Solaris 2.5 - 11 SPARC and X86</p></td>
-<td><p>http://www.unixpackages.com/</p></td>
-</tr>
-<tr class="odd">
-<td><p>OpensSSL for Windows, Linux, OSX, Android</p></td>
-<td><p>Pre-compiled packages at conan.io package manager:<br />
-<em>Windows</em> x86/x86_64 (Visual Studio 10, 12, 14, 15)<br />
-<em>Linux</em> x86/x86_64 (gcc 4.6, 4.8, 4.9, 5, 6, 7)<br />
-<em>OSx</em> (Apple clang).<br />
-Cross-building ready recipe: Linux ARM, Android.</p></td>
-<td><p><https://www.conan.io<br />
-https://conan.io/center/recipes/openssl?version=</p></td>
-</tr>
-<tr class="odd">
-<td><p>OpenSSL for Windows</p></td>
-<td><p>Pre-compiled Win32/64 1.0.2, 1.1.0, 1.1.1 and 3.0 libraries
-without external dependencies, primarily built for François Piette's
-Internet Component Suite (ICS) for Embarcadero (Borland) Delphi and C++
-development tools, but may be used for any Windows applications. The
-OpenSSL DLLs and EXE files are digitally code signed 'Open Source
-Developer, François PIETTE', so applications can self verify them for
-corruption.</p></td>
-<td><p>http://wiki.overbyte.eu/wiki/index.php/ICS_Download</p></td>
-</tr>
-<tr class="odd">
-<td><p>OpenSSL for Windows</p></td>
-<td><p>OpenSSL 3.3 and 3.0 LTS pre-compiled for Microsoft Windows with
-no external dependencies. The binary distributions can be used
-standalone or integrated into any Windows application. Installer, EXEs
-and DLLs are digitally signed with 'FireDaemon Technologies Limited'
-Extended Validation (EV) code signing certificate.</p></td>
-<td><p>https://www.firedaemon.com/get-openssl</p></td>
-</tr>
-<tr class="odd">
-<td><p>OpenSSL for NonStop</p></td>
-<td><p>Pre-compiled NonStop ia64/x86 executables and libraries for the
-HPE NonStop Operating Systems. Threaded versions are included. The SPT
-version depends on FLOSS, otherwise there are no other dependencies.
-32-bit versions are available. The builds are done by the ITUGLIB
-Technical Committee as part of Connect.</p></td>
-<td><p>https://ituglib.connect-community.org/apps/Ituglib/SrchOpenSrcLib.xhtml</p></td>
-</tr>
-</tbody>
-</table>
+### Third Party OpenSSL Related Binary Distributions
+| Product | Description | URL |
+| ------- | ----------- | --- |
+| OpenSSL for Web (using WebAssembly) | OpenSSL 3.0 ported to WebAssembly (in October 2021). Uses Emscripten and xterm.js to emulate a terminal in your browser. WASI binaries are supported too. The Wasm execution happens using WebWorkers if the browser supports them. Originally developed for the cryptology playground "CrypTool-Online". Code is open-source on GitHub. | [OpenSSL-React app](https://github.com/cryptool-org/openssl-webterm)<br />
+[Basic Wasm terminal](https://github.com/cryptool-org/wasm-webterm)<br /> [Running sample](https://www.cryptool.org/en/cto/openssl)| 
+|OpenSSL for Windows | Works with MSVC++, Builder 3/4/5, and MinGW. Comes in form of self-install executables. | https://slproweb.com/products/Win32OpenSSL.html |
+| OpenSSL for Solaris | Versions for Solaris 2.5 - 11 SPARC and X86 | http://www.unixpackages.com/ |
+| OpenSSL for Windows, Linux, OSX, Android | Pre-compiled packages at conan.io package manager:<br /><em>Windows</em> x86/x86_64 (Visual Studio 10, 12, 14, 15)<br /><em>Linux</em> x86/x86_64 (gcc 4.e6, 4.8, 4.9, 5, 6, 7)<br /><em>OSx</em> (Apple clang).<br />Cross-building ready recipe: Linux ARM, Android. | https://www.conan.io<br />https://conan.io/center/recipes/openssl?version= | 
+| OpenSSL for Windows | Pre-compiled Win32/64 1.0.2, 1.1.0, 1.1.1 and 3.0 libraries without external dependencies, primarily built for François Piette's Internet Component Suite (ICS) for Embarcadero (Borland) Delphi and C++ development tools, but may be used for any Windows applications. The OpenSSL DLLs and EXE files are digitally code signed 'Open Source Developer, François PIETTE', so applications can self verify them for corruption. |http://wiki.overbyte.eu/wiki/index.php/ICS_Download |
+|OpenSSL for Windows | OpenSSL 3.3 and 3.0 LTS pre-compiled for Microsoft Windows with no external dependencies. The binary distributions can be used
+standalone or integrated into any Windows application. Installer, EXEs and DLLs are digitally signed with 'FireDaemon Technologies Limited' Extended Validation (EV) code signing certificate. | https://www.firedaemon.com/get-openssl |
+| OpenSSL for NonStop | Pre-compiled NonStop ia64/x86 executables and libraries for the HPE NonStop Operating Systems. Threaded versions are included. The SPT version depends on FLOSS, otherwise there are no other dependencies. 32-bit versions are available. The builds are done by the ITUGLIB
+Technical Committee as part of Connect. | https://ituglib.connect-community.org/apps/Ituglib/SrchOpenSrcLib.xhtml |
 
 Third Party OpenSSL Related Binary Distributions
 
