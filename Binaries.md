@@ -1,3 +1,5 @@
+## Binaries
+
 Some people have offered to provide OpenSSL binary distributions for
 selected operating systems. The condition to get a link here is that the
 link is stable and can provide continued support for OpenSSL for a
@@ -35,7 +37,6 @@ not been evaluated or tested by the OpenSSL project.
 |OpenSSL for Windows | OpenSSL 3.3 and 3.0 LTS pre-compiled for Microsoft Windows with no external dependencies. The binary distributions can be used standalone or integrated into any Windows application. Installer, EXEs and DLLs are digitally signed with 'FireDaemon Technologies Limited' Extended Validation (EV) code signing certificate. | https://www.firedaemon.com/get-openssl |
 | OpenSSL for NonStop | Pre-compiled NonStop ia64/x86 executables and libraries for the HPE NonStop Operating Systems. Threaded versions are included. The SPT version depends on FLOSS, otherwise there are no other dependencies. 32-bit versions are available. The builds are done by the ITUGLIB Technical Committee as part of Connect. | https://ituglib.connect-community.org/apps/Ituglib/SrchOpenSrcLib.xhtml |
 
-Third Party OpenSSL Related Binary Distributions
 
 # Engines
 
@@ -49,6 +50,7 @@ the reference to their independent web sites here. In particular any
 donations or payments to any of these organizations will not be known
 to, seen by, or in any way benefit the OpenSSL project.*
 
+### Third Party OpenSSL compatible engines
 | Product                                        | Description                                                                                                                                                                                                                                                                                                                                                                                                                            | URL                                                     |
 |------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
 | Intel® QuickAssist Technology engine           | [Intel® QuickAssist Technology](http://www.intel.com/content/www/us/en/embedded/technology/quickassist/overview.html) provides acceleration for a number of cryptographic algorithms. QAT_engine adds support for Intel® QuickAssist Technology to OpenSSL-1.1.0 via the ENGINE framework. The definitive list of algorithms exposed into OpenSSL (a subset of those supported in the device) is defined on the associated github page. | <https://github.com/01org/QAT_Engine>                   |
@@ -59,4 +61,4 @@ to, seen by, or in any way benefit the OpenSSL project.*
 | wolfSSL wolfEngine                             | wolfSSL has an OpenSSL engine, wolfEngine. wolfEngine is structured as a separate standalone library which links against wolfSSL (libwolfssl) and OpenSSL. wolfEngine implements and exposes an OpenSSL engine implementation which wraps the wolfCrypt native API internally. Algorithm support matches that as listed on the wolfCrypt FIPS 140-2 certificate \#3389.                                                                | <https://github.com/wolfSSL/wolfEngine>                 |
 | wolfSSL wolfProvider                           | Similar to the wolfEngine above, the wolfSSL team has also created the wolfProvider. The wolfProvider is structured as a separate standalone library which links against wolfSSL (libwolfssl) and OpenSSL 3.0.0 using the new provider API. Algorithm support matches that as listed on the wolfCrypt FIPS 140-2 certificate \#3389.                                                                                                   | <https://github.com/wolfSSL/wolfProvider>               |
 
-Third Party OpenSSL compatible engines
+
