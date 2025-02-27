@@ -21,7 +21,7 @@ to, seen by, or in any way benefit the OpenSSL project.**
 **To make a donation to the project directly go to our [github sponsors
 page](https://github.com/sponsors/openssl). Alternatively consider
 becoming a [corporate
-sponsor](https://www.openssl.org/support/donations.html).**
+sponsor](https://openssl-foundation.org/donate/corporate/).**
 
 Use these OpenSSL derived products at your own risk; these products have
 not been evaluated or tested by the OpenSSL project.
